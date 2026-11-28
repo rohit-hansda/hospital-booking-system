@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - Hospital Care</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header>
+    <nav class="navbar">
+
+        <div class="logo">
+            Hospital Care
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="../index.html">Home</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="doctors.html">Doctors</a></li>
+
+            <li><a href="appointment.html">Appointment</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+            <li><a href="login.html">Login</a></li>
+
+        </ul>
+
+    </nav>
+</header>
+
+    <section class="appointment-section">
+
+        <div class="appointment-container">
+
+            <h1>Book an Appointment</h1>
+            <p>Fill in the details below to book your appointment.</p>
+
+            <form id="appointmentForm">
+
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="patientName" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="text" id="patientName" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number</label>
+                   <input type="tel" id="patientPhone" placeholder="Enter your phone number" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Select Department</label>
+
+                    <select id="department" required>
+                        <option value="">Choose Department</option>
+                        <option>Cardiology</option>
+                        <option>Neurology</option>
+                        <option>Pediatrics</option>
+                        <option>Orthopedics</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Select Doctor</label>
+
+                    <select id="doctor" required>
+                        <option value="">Choose Doctor</option>
+                        <option>Dr. Ananya Sen</option>
+                        <option>Dr. Arjun Das</option>
+                        <option>Dr. Priya Roy</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Appointment Date</label>
+                    <input type="date" id="appointmentDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Appointment Time</label>
+                   <input type="time" id="appointmentTime" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Reason for Visit</label>
+
+                    <textarea id="reason" rows="4" placeholder="Write your problem here..." required></textarea>
+                </div>
+
+                <button class="btn" type="submit">
+                    Book Appointment
+                </button>
+
+            </form>
+
+            <br>
+
+            <a href="../index.html">← Back to Home</a>
+
+        </div>
+
+    </section>
+
+    <script src="../js/script.js"></script>
+
+    <script src="../js/script.js"></script>
+<script src="../js/appointment.js"></script>
+</body>
+
+</body>
+
+</html>
